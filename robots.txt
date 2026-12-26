@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# Preview only. Update after client approval.
